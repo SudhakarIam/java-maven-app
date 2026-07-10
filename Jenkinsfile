@@ -3,17 +3,14 @@ pipeline {
   stages {
     stage("build"){
       steps{
-        
       }
     }
     stage("test"){
       steps{
-        
       }
     }
     stage("deployment"){
       steps{
-        
       }
     }
   }
